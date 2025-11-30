@@ -1,0 +1,19 @@
+{
+  "app_name": "v-mart",
+  "global": {
+    "phone_number": "Số điên thoại",
+    "password": "Mật khẩu"
+  },
+  "login_view": {
+    "login_title": "Đăng nhập",
+    "login_content": "Nhập số điện thoại và mật khẩu để đăng nhập V-mart",
+    "forgot_password": "Quên mật khẩu?",
+    "accept_policy_1": "Bằng việc Tiếp tục, bạn đã đồng ý với . ",
+    "term": "Điều khoản",
+    "accept_policy_2": " cùng ",
+    "policy": "Chính sách bảo mật và chia sẻ",
+    "accept_policy_3": " thông tin của V-mart",
+    "you_have_not_account": "Bạn chưa có tài khoản? ",
+    "register_now": "Đăng ký ngay"
+  }
+}
